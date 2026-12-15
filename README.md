@@ -23,3 +23,5 @@ when `OUTPUT_DIR` is set). Deterministic, standard library only,
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Bounty: https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be
